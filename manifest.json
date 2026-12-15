@@ -1,6 +1,15 @@
 {
-  "version": "0.1.0",
+  "version": "0.1.1",
   "items": [
+    {
+      "id": "npc_amanai",
+      "path": "portraits/npc_amanai.webp",
+      "w": 768,
+      "h": 1024,
+      "fx": 0.4,
+      "fy": 0.34,
+      "face": true
+    },
     {
       "id": "npc_choso",
       "path": "portraits/npc_choso.webp",
@@ -20,6 +29,15 @@
       "face": true
     },
     {
+      "id": "npc_gakuganji",
+      "path": "portraits/npc_gakuganji.webp",
+      "w": 768,
+      "h": 1024,
+      "fx": 0.31,
+      "fy": 0.3,
+      "face": true
+    },
+    {
       "id": "npc_geto_cult",
       "path": "portraits/npc_geto_cult.webp",
       "w": 768,
@@ -29,12 +47,75 @@
       "face": true
     },
     {
+      "id": "npc_geto_young",
+      "path": "portraits/npc_geto_young.webp",
+      "w": 768,
+      "h": 1024,
+      "fx": 0.24,
+      "fy": 0.345,
+      "face": true
+    },
+    {
       "id": "npc_gojo",
       "path": "portraits/npc_gojo.webp",
       "w": 768,
       "h": 1024,
       "fx": 0.36,
       "fy": 0.315,
+      "face": true
+    },
+    {
+      "id": "npc_gojo_young",
+      "path": "portraits/npc_gojo_young.webp",
+      "w": 768,
+      "h": 1024,
+      "fx": 0.34,
+      "fy": 0.45,
+      "face": true
+    },
+    {
+      "id": "npc_hakari",
+      "path": "portraits/npc_hakari.webp",
+      "w": 768,
+      "h": 1024,
+      "fx": 0.32,
+      "fy": 0.36,
+      "face": true
+    },
+    {
+      "id": "npc_hana",
+      "path": "portraits/npc_hana.webp",
+      "w": 768,
+      "h": 1024,
+      "fx": 0.38,
+      "fy": 0.47,
+      "face": true
+    },
+    {
+      "id": "npc_hanami",
+      "path": "portraits/npc_hanami.webp",
+      "w": 768,
+      "h": 1024,
+      "fx": 0.33,
+      "fy": 0.47,
+      "face": true
+    },
+    {
+      "id": "npc_higuruma",
+      "path": "portraits/npc_higuruma.webp",
+      "w": 768,
+      "h": 1024,
+      "fx": 0.35,
+      "fy": 0.34,
+      "face": true
+    },
+    {
+      "id": "npc_ijichi",
+      "path": "portraits/npc_ijichi.webp",
+      "w": 768,
+      "h": 1024,
+      "fx": 0.36,
+      "fy": 0.355,
       "face": true
     },
     {
@@ -56,12 +137,57 @@
       "face": true
     },
     {
+      "id": "npc_jogo",
+      "path": "portraits/npc_jogo.webp",
+      "w": 768,
+      "h": 1024,
+      "fx": 0.31,
+      "fy": 0.35,
+      "face": true
+    },
+    {
+      "id": "npc_kashimo",
+      "path": "portraits/npc_kashimo.webp",
+      "w": 768,
+      "h": 1024,
+      "fx": 0.36,
+      "fy": 0.435,
+      "face": true
+    },
+    {
+      "id": "npc_kashimo--e2",
+      "path": "portraits/npc_kashimo--e2.webp",
+      "w": 768,
+      "h": 1024,
+      "fx": 0.34,
+      "fy": 0.3,
+      "face": true
+    },
+    {
       "id": "npc_kenjaku",
       "path": "portraits/npc_kenjaku.webp",
       "w": 768,
       "h": 1024,
       "fx": 0.25,
       "fy": 0.36,
+      "face": true
+    },
+    {
+      "id": "npc_kenjaku--e1",
+      "path": "portraits/npc_kenjaku--e1.webp",
+      "w": 768,
+      "h": 1024,
+      "fx": 0.44,
+      "fy": 0.3,
+      "face": true
+    },
+    {
+      "id": "npc_kenjaku--e2",
+      "path": "portraits/npc_kenjaku--e2.webp",
+      "w": 768,
+      "h": 1024,
+      "fx": 0.4,
+      "fy": 0.3,
       "face": true
     },
     {
@@ -74,12 +200,39 @@
       "face": true
     },
     {
+      "id": "npc_kusakabe",
+      "path": "portraits/npc_kusakabe.webp",
+      "w": 768,
+      "h": 1024,
+      "fx": 0.37,
+      "fy": 0.3,
+      "face": true
+    },
+    {
+      "id": "npc_larue",
+      "path": "portraits/npc_larue.webp",
+      "w": 768,
+      "h": 1024,
+      "fx": 0.41,
+      "fy": 0.3,
+      "face": true
+    },
+    {
       "id": "npc_mahito",
       "path": "portraits/npc_mahito.webp",
       "w": 768,
       "h": 1024,
       "fx": 0.34,
       "fy": 0.355,
+      "face": true
+    },
+    {
+      "id": "npc_mai",
+      "path": "portraits/npc_mai.webp",
+      "w": 768,
+      "h": 1024,
+      "fx": 0.35,
+      "fy": 0.31,
       "face": true
     },
     {
@@ -101,12 +254,75 @@
       "face": true
     },
     {
+      "id": "npc_miguel",
+      "path": "portraits/npc_miguel.webp",
+      "w": 768,
+      "h": 1024,
+      "fx": 0.45,
+      "fy": 0.3,
+      "face": true
+    },
+    {
+      "id": "npc_miguel--e1",
+      "path": "portraits/npc_miguel--e1.webp",
+      "w": 768,
+      "h": 1024,
+      "fx": 0.36,
+      "fy": 0.29,
+      "face": true
+    },
+    {
+      "id": "npc_miwa",
+      "path": "portraits/npc_miwa.webp",
+      "w": 768,
+      "h": 1024,
+      "fx": 0.39,
+      "fy": 0.36,
+      "face": true
+    },
+    {
       "id": "npc_nanami",
       "path": "portraits/npc_nanami.webp",
       "w": 768,
       "h": 1024,
       "fx": 0.34,
       "fy": 0.37,
+      "face": true
+    },
+    {
+      "id": "npc_nanami--e3",
+      "path": "portraits/npc_nanami--e3.webp",
+      "w": 768,
+      "h": 1024,
+      "fx": 0.34,
+      "fy": 0.365,
+      "face": true
+    },
+    {
+      "id": "npc_naoya",
+      "path": "portraits/npc_naoya.webp",
+      "w": 768,
+      "h": 1024,
+      "fx": 0.37,
+      "fy": 0.31,
+      "face": true
+    },
+    {
+      "id": "npc_naoya--e6",
+      "path": "portraits/npc_naoya--e6.webp",
+      "w": 768,
+      "h": 1024,
+      "fx": 0.345,
+      "fy": 0.325,
+      "face": true
+    },
+    {
+      "id": "npc_noritoshi",
+      "path": "portraits/npc_noritoshi.webp",
+      "w": 768,
+      "h": 1024,
+      "fx": 0.365,
+      "fy": 0.31,
       "face": true
     },
     {
@@ -128,6 +344,15 @@
       "face": true
     },
     {
+      "id": "npc_ryu",
+      "path": "portraits/npc_ryu.webp",
+      "w": 768,
+      "h": 1024,
+      "fx": 0.38,
+      "fy": 0.28,
+      "face": true
+    },
+    {
       "id": "npc_shoko",
       "path": "portraits/npc_shoko.webp",
       "w": 768,
@@ -146,6 +371,24 @@
       "face": true
     },
     {
+      "id": "npc_sukuna--e1",
+      "path": "portraits/npc_sukuna--e1.webp",
+      "w": 768,
+      "h": 1024,
+      "fx": 0.4,
+      "fy": 0.3,
+      "face": true
+    },
+    {
+      "id": "npc_takaba",
+      "path": "portraits/npc_takaba.webp",
+      "w": 768,
+      "h": 1024,
+      "fx": 0.33,
+      "fy": 0.3,
+      "face": true
+    },
+    {
       "id": "npc_todo",
       "path": "portraits/npc_todo.webp",
       "w": 768,
@@ -161,6 +404,87 @@
       "h": 1024,
       "fx": 0.36,
       "fy": 0.32,
+      "face": true
+    },
+    {
+      "id": "npc_tsukumo",
+      "path": "portraits/npc_tsukumo.webp",
+      "w": 768,
+      "h": 1024,
+      "fx": 0.45,
+      "fy": 0.305,
+      "face": true
+    },
+    {
+      "id": "npc_uraume",
+      "path": "portraits/npc_uraume.webp",
+      "w": 768,
+      "h": 1024,
+      "fx": 0.33,
+      "fy": 0.305,
+      "face": true
+    },
+    {
+      "id": "npc_uro",
+      "path": "portraits/npc_uro.webp",
+      "w": 768,
+      "h": 1024,
+      "fx": 0.37,
+      "fy": 0.3,
+      "face": true
+    },
+    {
+      "id": "npc_uro--e1",
+      "path": "portraits/npc_uro--e1.webp",
+      "w": 768,
+      "h": 1024,
+      "fx": 0.4,
+      "fy": 0.31,
+      "face": true
+    },
+    {
+      "id": "npc_utahime",
+      "path": "portraits/npc_utahime.webp",
+      "w": 768,
+      "h": 1024,
+      "fx": 0.365,
+      "fy": 0.31,
+      "face": true
+    },
+    {
+      "id": "npc_yaga",
+      "path": "portraits/npc_yaga.webp",
+      "w": 768,
+      "h": 1024,
+      "fx": 0.385,
+      "fy": 0.345,
+      "face": true
+    },
+    {
+      "id": "npc_yorozu",
+      "path": "portraits/npc_yorozu.webp",
+      "w": 768,
+      "h": 1024,
+      "fx": 0.385,
+      "fy": 0.31,
+      "face": true
+    },
+    {
+      "id": "npc_yorozu--e1",
+      "path": "portraits/npc_yorozu--e1.webp",
+      "w": 768,
+      "h": 1024,
+      "fx": 0.39,
+      "fy": 0.35,
+      "face": true
+    },
+    {
+      "id": "npc_yuta_zero",
+      "path": "portraits/npc_yuta_zero.webp",
+      "w": 768,
+      "h": 1024,
+      "fx": 0.35,
+      "fy": 0.4,
       "face": true
     }
   ]
