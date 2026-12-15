@@ -1,0 +1,167 @@
+{
+  "version": "0.1.0",
+  "items": [
+    {
+      "id": "npc_choso",
+      "path": "portraits/npc_choso.webp",
+      "w": 768,
+      "h": 1024,
+      "fx": 0.34,
+      "fy": 0.4,
+      "face": true
+    },
+    {
+      "id": "npc_fushiguro",
+      "path": "portraits/npc_fushiguro.webp",
+      "w": 768,
+      "h": 1024,
+      "fx": 0.45,
+      "fy": 0.38,
+      "face": true
+    },
+    {
+      "id": "npc_geto_cult",
+      "path": "portraits/npc_geto_cult.webp",
+      "w": 768,
+      "h": 1024,
+      "fx": 0.36,
+      "fy": 0.37,
+      "face": true
+    },
+    {
+      "id": "npc_gojo",
+      "path": "portraits/npc_gojo.webp",
+      "w": 768,
+      "h": 1024,
+      "fx": 0.36,
+      "fy": 0.315,
+      "face": true
+    },
+    {
+      "id": "npc_inumaki",
+      "path": "portraits/npc_inumaki.webp",
+      "w": 768,
+      "h": 1024,
+      "fx": 0.39,
+      "fy": 0.4,
+      "face": true
+    },
+    {
+      "id": "npc_itadori",
+      "path": "portraits/npc_itadori.webp",
+      "w": 768,
+      "h": 1024,
+      "fx": 0.35,
+      "fy": 0.42,
+      "face": true
+    },
+    {
+      "id": "npc_kenjaku",
+      "path": "portraits/npc_kenjaku.webp",
+      "w": 768,
+      "h": 1024,
+      "fx": 0.25,
+      "fy": 0.36,
+      "face": true
+    },
+    {
+      "id": "npc_kugisaki",
+      "path": "portraits/npc_kugisaki.webp",
+      "w": 768,
+      "h": 1024,
+      "fx": 0.4,
+      "fy": 0.36,
+      "face": true
+    },
+    {
+      "id": "npc_mahito",
+      "path": "portraits/npc_mahito.webp",
+      "w": 768,
+      "h": 1024,
+      "fx": 0.34,
+      "fy": 0.355,
+      "face": true
+    },
+    {
+      "id": "npc_maki",
+      "path": "portraits/npc_maki.webp",
+      "w": 768,
+      "h": 1024,
+      "fx": 0.29,
+      "fy": 0.39,
+      "face": true
+    },
+    {
+      "id": "npc_meimei",
+      "path": "portraits/npc_meimei.webp",
+      "w": 768,
+      "h": 1024,
+      "fx": 0.37,
+      "fy": 0.37,
+      "face": true
+    },
+    {
+      "id": "npc_nanami",
+      "path": "portraits/npc_nanami.webp",
+      "w": 768,
+      "h": 1024,
+      "fx": 0.34,
+      "fy": 0.37,
+      "face": true
+    },
+    {
+      "id": "npc_okkotsu",
+      "path": "portraits/npc_okkotsu.webp",
+      "w": 768,
+      "h": 1024,
+      "fx": 0.23,
+      "fy": 0.36,
+      "face": true
+    },
+    {
+      "id": "npc_panda",
+      "path": "portraits/npc_panda.webp",
+      "w": 768,
+      "h": 1024,
+      "fx": 0.36,
+      "fy": 0.29,
+      "face": true
+    },
+    {
+      "id": "npc_shoko",
+      "path": "portraits/npc_shoko.webp",
+      "w": 768,
+      "h": 1024,
+      "fx": 0.38,
+      "fy": 0.38,
+      "face": true
+    },
+    {
+      "id": "npc_sukuna",
+      "path": "portraits/npc_sukuna.webp",
+      "w": 768,
+      "h": 1024,
+      "fx": 0.3,
+      "fy": 0.34,
+      "face": true
+    },
+    {
+      "id": "npc_todo",
+      "path": "portraits/npc_todo.webp",
+      "w": 768,
+      "h": 1024,
+      "fx": 0.34,
+      "fy": 0.3,
+      "face": true
+    },
+    {
+      "id": "npc_toji",
+      "path": "portraits/npc_toji.webp",
+      "w": 768,
+      "h": 1024,
+      "fx": 0.36,
+      "fy": 0.32,
+      "face": true
+    }
+  ]
+}

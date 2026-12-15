@@ -1,0 +1,20 @@
+{
+  "npc_choso": {"fx": 0.34, "fy": 0.4},
+  "npc_fushiguro": {"fx": 0.45, "fy": 0.38},
+  "npc_geto_cult": {"fx": 0.36, "fy": 0.37},
+  "npc_gojo": {"fx": 0.36, "fy": 0.315},
+  "npc_inumaki": {"fx": 0.39, "fy": 0.4},
+  "npc_itadori": {"fx": 0.35, "fy": 0.42},
+  "npc_kenjaku": {"fx": 0.25, "fy": 0.36},
+  "npc_kugisaki": {"fx": 0.4, "fy": 0.36},
+  "npc_mahito": {"fx": 0.34, "fy": 0.355},
+  "npc_maki": {"fx": 0.29, "fy": 0.39},
+  "npc_meimei": {"fx": 0.37, "fy": 0.37},
+  "npc_nanami": {"fx": 0.34, "fy": 0.37},
+  "npc_okkotsu": {"fx": 0.23, "fy": 0.36},
+  "npc_panda": {"fx": 0.36, "fy": 0.29},
+  "npc_shoko": {"fx": 0.38, "fy": 0.38},
+  "npc_sukuna": {"fx": 0.3, "fy": 0.34},
+  "npc_todo": {"fx": 0.34, "fy": 0.3},
+  "npc_toji": {"fx": 0.36, "fy": 0.32}
+}
