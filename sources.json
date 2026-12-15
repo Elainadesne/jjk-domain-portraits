@@ -1,0 +1,626 @@
+{
+ "portraits/npc_amanai.webp": {
+  "source": "portraits/npc_amanai.png",
+  "sha256": "7d3cdf619113647d026cd18c3ff9f2f59246cfb8b2869258b381e723a5eab536",
+  "w": 832,
+  "h": 1216,
+  "png_kb": 1063,
+  "webp_kb": 646
+ },
+ "portraits/npc_amanai_b.webp": {
+  "source": "portraits/npc_amanai_b.png",
+  "sha256": "2ff8babecf75de763f60507c48b13c7ad3c0c5ee42095ed884a7d01cc5e372f2",
+  "w": 832,
+  "h": 1216,
+  "png_kb": 1090,
+  "webp_kb": 668
+ },
+ "portraits/npc_choso.webp": {
+  "source": "portraits/npc_choso.png",
+  "sha256": "847b763335cde8bbb50487466a8f952f22d2974fe5feba7760e77e5082848b22",
+  "w": 832,
+  "h": 1216,
+  "png_kb": 1016,
+  "webp_kb": 631
+ },
+ "portraits/npc_choso_b.webp": {
+  "source": "portraits/npc_choso_b.png",
+  "sha256": "6f2c2b2d1eaa9e7b95ac072898ae008d85bec177647039463690669eca1c0538",
+  "w": 832,
+  "h": 1216,
+  "png_kb": 1114,
+  "webp_kb": 683
+ },
+ "portraits/npc_fushiguro.webp": {
+  "source": "portraits/npc_fushiguro.png",
+  "sha256": "d93f21c5ceae8fd8a5434a840278badee4958975291e57e4f0b48650154d5a0e",
+  "w": 832,
+  "h": 1216,
+  "png_kb": 1155,
+  "webp_kb": 738
+ },
+ "portraits/npc_fushiguro_b.webp": {
+  "source": "portraits/npc_fushiguro_b.png",
+  "sha256": "6c28ea8d2dd07ce11e5fbcb3f3dc5aaeaa71229c3fdd2d19cfb404b9e1ed9073",
+  "w": 832,
+  "h": 1216,
+  "png_kb": 995,
+  "webp_kb": 613
+ },
+ "portraits/npc_gakuganji.webp": {
+  "source": "portraits/npc_gakuganji.png",
+  "sha256": "bf5de0364a10d654931b13976a8ab8ee5848403b32fce39c47974cb04c3ddf1e",
+  "w": 832,
+  "h": 1216,
+  "png_kb": 943,
+  "webp_kb": 589
+ },
+ "portraits/npc_geto_cult.webp": {
+  "source": "portraits/npc_geto_cult.png",
+  "sha256": "72ce369e20ed6ea08d2b3d9fac54937c2890e68ec01772e7e5afd20288c84c19",
+  "w": 832,
+  "h": 1216,
+  "png_kb": 1218,
+  "webp_kb": 744
+ },
+ "portraits/npc_geto_cult_b.webp": {
+  "source": "portraits/npc_geto_cult_b.png",
+  "sha256": "163bd90762c81a912d4d0d93ebcbe957abcef84e9baab3329945d165e7303d0d",
+  "w": 832,
+  "h": 1216,
+  "png_kb": 1261,
+  "webp_kb": 775
+ },
+ "portraits/npc_geto_young.webp": {
+  "source": "portraits/npc_geto_young.png",
+  "sha256": "bd7e0eda872afad4f19bb394d3ed228683ad17e9fa3c366c41e6c16ff85db8ed",
+  "w": 832,
+  "h": 1216,
+  "png_kb": 943,
+  "webp_kb": 586
+ },
+ "portraits/npc_gojo.webp": {
+  "source": "portraits/npc_gojo.png",
+  "sha256": "b9a63782cca2a908377674056241740f322c417cc6fe020e44020a4da546e879",
+  "w": 832,
+  "h": 1216,
+  "png_kb": 1001,
+  "webp_kb": 658
+ },
+ "portraits/npc_gojo_b.webp": {
+  "source": "portraits/npc_gojo_b.png",
+  "sha256": "0889cf8320fa4d9ba746cfa0c1e24d7e6d38016ee60867cdd2b4dd009651fa3f",
+  "w": 832,
+  "h": 1216,
+  "png_kb": 1014,
+  "webp_kb": 636
+ },
+ "portraits/npc_gojo_c.webp": {
+  "source": "portraits/npc_gojo_c.png",
+  "sha256": "787b24ae7b211db3f8654a9a4345527d32fbb545b4b0760d24865edb08a01f02",
+  "w": 832,
+  "h": 1216,
+  "png_kb": 963,
+  "webp_kb": 619
+ },
+ "portraits/npc_gojo_young.webp": {
+  "source": "portraits/npc_gojo_young.png",
+  "sha256": "498e03dd93219d14ca6e18a60e2e9ed28720d09de3e3b93a1355b6e6491d8ccb",
+  "w": 832,
+  "h": 1216,
+  "png_kb": 1065,
+  "webp_kb": 671
+ },
+ "portraits/npc_hakari.webp": {
+  "source": "portraits/npc_hakari.png",
+  "sha256": "2996d746c79608ef1ed86324f215e33cae593c13e0c46ce5e229a56b46108725",
+  "w": 832,
+  "h": 1216,
+  "png_kb": 969,
+  "webp_kb": 612
+ },
+ "portraits/npc_hana.webp": {
+  "source": "portraits/npc_hana.png",
+  "sha256": "4e3e83241fdeb8f25e1afb0f12204199663cbb58bd31d473872859f5c3c0dc2e",
+  "w": 832,
+  "h": 1216,
+  "png_kb": 996,
+  "webp_kb": 627
+ },
+ "portraits/npc_hanami.webp": {
+  "source": "portraits/npc_hanami.png",
+  "sha256": "b910707caa8285a85ba19cfb46e132c5f2a391c2ee4587afb5c2cc13aac7781d",
+  "w": 832,
+  "h": 1216,
+  "png_kb": 884,
+  "webp_kb": 541
+ },
+ "portraits/npc_higuruma.webp": {
+  "source": "portraits/npc_higuruma.png",
+  "sha256": "3c8d56ea315b802c5779cc25b0dee7fc60a3b16dd64448c42eeb3b781cc14a0a",
+  "w": 832,
+  "h": 1216,
+  "png_kb": 1055,
+  "webp_kb": 637
+ },
+ "portraits/npc_ijichi.webp": {
+  "source": "portraits/npc_ijichi.png",
+  "sha256": "0d9d07156663bbf90179c94f3ebbe0aca97ac31f3896d8bad71692522c2a14cf",
+  "w": 832,
+  "h": 1216,
+  "png_kb": 893,
+  "webp_kb": 541
+ },
+ "portraits/npc_inumaki.webp": {
+  "source": "portraits/npc_inumaki.png",
+  "sha256": "5df541f7671809ddc6721e2474663e2518dab83ead8d73f2875d802a699c4340",
+  "w": 832,
+  "h": 1216,
+  "png_kb": 1202,
+  "webp_kb": 817
+ },
+ "portraits/npc_inumaki_b.webp": {
+  "source": "portraits/npc_inumaki_b.png",
+  "sha256": "fe063c3493795559b813ef492c0a7cf1e36410a3eb1855fb8ee2a0cbba26f063",
+  "w": 832,
+  "h": 1216,
+  "png_kb": 869,
+  "webp_kb": 546
+ },
+ "portraits/npc_inumaki_c.webp": {
+  "source": "portraits/npc_inumaki_c.png",
+  "sha256": "b0990c961b76c2b08df86503b5e6d6ff909d5309f6af65a13cab73cc1272089c",
+  "w": 832,
+  "h": 1216,
+  "png_kb": 987,
+  "webp_kb": 628
+ },
+ "portraits/npc_itadori.webp": {
+  "source": "portraits/npc_itadori.png",
+  "sha256": "64fd84e751efc68863b1c0bfb3e26046860ae973dda5c4935cb48f4e4c39beee",
+  "w": 832,
+  "h": 1216,
+  "png_kb": 1012,
+  "webp_kb": 650
+ },
+ "portraits/npc_jogo.webp": {
+  "source": "portraits/npc_jogo.png",
+  "sha256": "32f58e3148dacd4dad7d48e110bf0d130ab7687a69b5a66a12fb558858bbed37",
+  "w": 832,
+  "h": 1216,
+  "png_kb": 886,
+  "webp_kb": 582
+ },
+ "portraits/npc_jogo_b.webp": {
+  "source": "portraits/npc_jogo_b.png",
+  "sha256": "1354925900112952ee8d2f815119be3c5fd8b246ed13ce9a5fea5f2a0ab27f20",
+  "w": 832,
+  "h": 1216,
+  "png_kb": 887,
+  "webp_kb": 570
+ },
+ "portraits/npc_kashimo.webp": {
+  "source": "portraits/npc_kashimo.png",
+  "sha256": "e574bf31f4496c8baa6a92523f4ce693d42fc9d29000eaaec0a97ea6ca12fa73",
+  "w": 832,
+  "h": 1216,
+  "png_kb": 1222,
+  "webp_kb": 772
+ },
+ "portraits/npc_kashimo@e2.webp": {
+  "source": "portraits/npc_kashimo@e2.png",
+  "sha256": "20c8ed0eddf32f460f3fb3fb49dc0b2633c8b311007615ff71b8464244a5281e",
+  "w": 832,
+  "h": 1216,
+  "png_kb": 1130,
+  "webp_kb": 706
+ },
+ "portraits/npc_kenjaku.webp": {
+  "source": "portraits/npc_kenjaku.png",
+  "sha256": "62908309841ea94582bc91188f03a192b7a314687696d6ac3cbf0995e21dcfb0",
+  "w": 832,
+  "h": 1216,
+  "png_kb": 1349,
+  "webp_kb": 844
+ },
+ "portraits/npc_kenjaku@e1.webp": {
+  "source": "portraits/npc_kenjaku@e1.png",
+  "sha256": "c6870b55b76ba4fd11f05b616fcf04ff9bde829acc306b12bbf5ef532d82340f",
+  "w": 832,
+  "h": 1216,
+  "png_kb": 1074,
+  "webp_kb": 666
+ },
+ "portraits/npc_kenjaku@e2.webp": {
+  "source": "portraits/npc_kenjaku@e2.png",
+  "sha256": "0ff75242324593407bf061c5e785ff0d49106bd6cd78c4e59a4c324c65c2fa76",
+  "w": 832,
+  "h": 1216,
+  "png_kb": 1032,
+  "webp_kb": 649
+ },
+ "portraits/npc_kugisaki.webp": {
+  "source": "portraits/npc_kugisaki.png",
+  "sha256": "d58b26ee02ec5b502967696368149cbd193bacaf4877bc578c70a9c2f012fac5",
+  "w": 832,
+  "h": 1216,
+  "png_kb": 976,
+  "webp_kb": 623
+ },
+ "portraits/npc_kugisaki_b.webp": {
+  "source": "portraits/npc_kugisaki_b.png",
+  "sha256": "01c71a58d5cbd22fbb7bc365137eb3307230ebef8118df306d574138add4dd9d",
+  "w": 832,
+  "h": 1216,
+  "png_kb": 940,
+  "webp_kb": 595
+ },
+ "portraits/npc_kusakabe.webp": {
+  "source": "portraits/npc_kusakabe.png",
+  "sha256": "ba04b02014f94728423da9062fea2669fd1b05f789ca7bf69700040151d4e047",
+  "w": 832,
+  "h": 1216,
+  "png_kb": 982,
+  "webp_kb": 602
+ },
+ "portraits/npc_larue.webp": {
+  "source": "portraits/npc_larue.png",
+  "sha256": "4eb126bfa0592c973c193730d93fb73713e6bfd1c4348c6eebb0d0db92733559",
+  "w": 832,
+  "h": 1216,
+  "png_kb": 1141,
+  "webp_kb": 735
+ },
+ "portraits/npc_mahito.webp": {
+  "source": "portraits/npc_mahito.png",
+  "sha256": "8e868b060a797652df00b1ceba88a958d5e7fc2ca32f3d16d1ad40fcbdc2174a",
+  "w": 832,
+  "h": 1216,
+  "png_kb": 1278,
+  "webp_kb": 868
+ },
+ "portraits/npc_mahito_b.webp": {
+  "source": "portraits/npc_mahito_b.png",
+  "sha256": "e0e376d16b449387bacbbec2ccf52ed608fe5445c66d7b1636f257c7065ca974",
+  "w": 832,
+  "h": 1216,
+  "png_kb": 970,
+  "webp_kb": 600
+ },
+ "portraits/npc_mahito_c.webp": {
+  "source": "portraits/npc_mahito_c.png",
+  "sha256": "595debe0ddfdf82c8ee5d3a0ef98adbd96bd9326bcca4e0c36732655dd84d249",
+  "w": 832,
+  "h": 1216,
+  "png_kb": 1146,
+  "webp_kb": 714
+ },
+ "portraits/npc_mai.webp": {
+  "source": "portraits/npc_mai.png",
+  "sha256": "6c5dffac5782a8eb2767d2733d5f323a55447982660859d9bb746350b7889005",
+  "w": 832,
+  "h": 1216,
+  "png_kb": 1022,
+  "webp_kb": 629
+ },
+ "portraits/npc_maki.webp": {
+  "source": "portraits/npc_maki.png",
+  "sha256": "1dd343a9807d84bcff35c9e25607ad1b5062d1a993d2517dd5ab26b0ffafc5af",
+  "w": 832,
+  "h": 1216,
+  "png_kb": 1063,
+  "webp_kb": 664
+ },
+ "portraits/npc_maki_b.webp": {
+  "source": "portraits/npc_maki_b.png",
+  "sha256": "a97a2eab80bda7f05ab0644794b630e06a3b4e8a6610284b311c7d30cdfab40a",
+  "w": 832,
+  "h": 1216,
+  "png_kb": 986,
+  "webp_kb": 618
+ },
+ "portraits/npc_meimei.webp": {
+  "source": "portraits/npc_meimei.png",
+  "sha256": "021907d51f61f758f46fc6f9b9d6cb0f5ddd392de7c20b7a3ae9f2f2d92a12df",
+  "w": 832,
+  "h": 1216,
+  "png_kb": 1148,
+  "webp_kb": 727
+ },
+ "portraits/npc_meimei_b.webp": {
+  "source": "portraits/npc_meimei_b.png",
+  "sha256": "2526fc168051faf020ab3247ed0f8306f347891d52952fe6f4b1797faac659f8",
+  "w": 832,
+  "h": 1216,
+  "png_kb": 1162,
+  "webp_kb": 720
+ },
+ "portraits/npc_miguel.webp": {
+  "source": "portraits/npc_miguel.png",
+  "sha256": "51222948511c928b1a0e3e27ad294b266a5b23dbff1409452297887a068ae64d",
+  "w": 832,
+  "h": 1216,
+  "png_kb": 1069,
+  "webp_kb": 692
+ },
+ "portraits/npc_miguel@e1.webp": {
+  "source": "portraits/npc_miguel@e1.png",
+  "sha256": "339a9839b307cb4de56f4902ca9a97f15ccd3955c460d5f3ebec29c257acb5cf",
+  "w": 832,
+  "h": 1216,
+  "png_kb": 1145,
+  "webp_kb": 748
+ },
+ "portraits/npc_miwa.webp": {
+  "source": "portraits/npc_miwa.png",
+  "sha256": "a529d52860e96eda392f328715e0b284c5d360a0d47cb4db75152af36cea1704",
+  "w": 832,
+  "h": 1216,
+  "png_kb": 1029,
+  "webp_kb": 655
+ },
+ "portraits/npc_nanami.webp": {
+  "source": "portraits/npc_nanami.png",
+  "sha256": "5a16ab7b70026e2269e585220159b991b091d55f65cc486127bdc98a00a6a86c",
+  "w": 832,
+  "h": 1216,
+  "png_kb": 1059,
+  "webp_kb": 681
+ },
+ "portraits/npc_nanami@e3.webp": {
+  "source": "portraits/npc_nanami@e3.png",
+  "sha256": "eec4c59ef8034a362b9f7b9cda4632e0d2ca2442afda19f401060e10230104ab",
+  "w": 832,
+  "h": 1216,
+  "png_kb": 1007,
+  "webp_kb": 640
+ },
+ "portraits/npc_naoya.webp": {
+  "source": "portraits/npc_naoya.png",
+  "sha256": "f7cd291393a79b7aa29dfc555b764ffb08f390becc35ab579d8954e5fda2a4f1",
+  "w": 832,
+  "h": 1216,
+  "png_kb": 1000,
+  "webp_kb": 606
+ },
+ "portraits/npc_naoya@e6.webp": {
+  "source": "portraits/npc_naoya@e6.png",
+  "sha256": "551956c0d326ef1dd3a36b2c7273c7538bac3f0d1c9d7b4f8ffb4282bffd2524",
+  "w": 832,
+  "h": 1216,
+  "png_kb": 1313,
+  "webp_kb": 875
+ },
+ "portraits/npc_noritoshi.webp": {
+  "source": "portraits/npc_noritoshi.png",
+  "sha256": "ba95e09291c67732070512ca39871633ced503eacc4f78fde71f01536104c6e6",
+  "w": 832,
+  "h": 1216,
+  "png_kb": 1142,
+  "webp_kb": 703
+ },
+ "portraits/npc_okkotsu.webp": {
+  "source": "portraits/npc_okkotsu.png",
+  "sha256": "7b103f8f7a992fc27ab1d49a592423013f8285d0a20329442d005a01996eb7f3",
+  "w": 832,
+  "h": 1216,
+  "png_kb": 828,
+  "webp_kb": 521
+ },
+ "portraits/npc_okkotsu_b.webp": {
+  "source": "portraits/npc_okkotsu_b.png",
+  "sha256": "c2fff0bc8b3a24dcccef2ae10056e7914c88f8ea0caa5f5fd96ddec6b3ef53ea",
+  "w": 832,
+  "h": 1216,
+  "png_kb": 1084,
+  "webp_kb": 680
+ },
+ "portraits/npc_okkotsu_c.webp": {
+  "source": "portraits/npc_okkotsu_c.png",
+  "sha256": "70c12340d821aa054eda96f06e2663e6ff103896d1f4870fa4f8ef01885ebc35",
+  "w": 832,
+  "h": 1216,
+  "png_kb": 1108,
+  "webp_kb": 702
+ },
+ "portraits/npc_panda.webp": {
+  "source": "portraits/npc_panda.png",
+  "sha256": "c662c057e7f5324b8a27e21f40fde0e658c35aa00594651c39f493ef80d56b02",
+  "w": 832,
+  "h": 1216,
+  "png_kb": 1015,
+  "webp_kb": 610
+ },
+ "portraits/npc_panda_b.webp": {
+  "source": "portraits/npc_panda_b.png",
+  "sha256": "b8ef386b17b9fb4457420c603d71a11f28c43514a01e8112784882377d5f5026",
+  "w": 832,
+  "h": 1216,
+  "png_kb": 907,
+  "webp_kb": 560
+ },
+ "portraits/npc_ryu.webp": {
+  "source": "portraits/npc_ryu.png",
+  "sha256": "14456b2fb086a194160844901590d09cef3e0dcd0b44ddeeed48f928154a9279",
+  "w": 832,
+  "h": 1216,
+  "png_kb": 1285,
+  "webp_kb": 824
+ },
+ "portraits/npc_shoko.webp": {
+  "source": "portraits/npc_shoko.png",
+  "sha256": "88b8f6f1b178e07ff38f07e1f9030dad534a6314ec696ff0a891d8cd556548b7",
+  "w": 832,
+  "h": 1216,
+  "png_kb": 1057,
+  "webp_kb": 650
+ },
+ "portraits/npc_sukuna.webp": {
+  "source": "portraits/npc_sukuna.png",
+  "sha256": "50c618bfc8c7b7d78a60ff3d305628bce7f6c7362d09bdd36002e1b5b4956059",
+  "w": 832,
+  "h": 1216,
+  "png_kb": 841,
+  "webp_kb": 590
+ },
+ "portraits/npc_sukuna@e1.webp": {
+  "source": "portraits/npc_sukuna@e1.png",
+  "sha256": "de9932c5178a14b8b546924a81d93f3e05b01370d77fe1a1f5679168aabf39ab",
+  "w": 832,
+  "h": 1216,
+  "png_kb": 1158,
+  "webp_kb": 749
+ },
+ "portraits/npc_sukuna_b.webp": {
+  "source": "portraits/npc_sukuna_b.png",
+  "sha256": "35acd0c9cac1ae83f16de64bc8e2cfd97d67fa762a323395b24ff8b7daceee42",
+  "w": 832,
+  "h": 1216,
+  "png_kb": 1016,
+  "webp_kb": 640
+ },
+ "portraits/npc_sukuna_c.webp": {
+  "source": "portraits/npc_sukuna_c.png",
+  "sha256": "ff1012e19f048fe9636e1213815da73dbb9a1b992b333e352f77a4dc2266553a",
+  "w": 832,
+  "h": 1216,
+  "png_kb": 923,
+  "webp_kb": 572
+ },
+ "portraits/npc_takaba.webp": {
+  "source": "portraits/npc_takaba.png",
+  "sha256": "9629badbef6976c09951c93cf7cbd8c491bbd2ddbfaf4d7965d7e863aadeb25b",
+  "w": 832,
+  "h": 1216,
+  "png_kb": 916,
+  "webp_kb": 573
+ },
+ "portraits/npc_todo.webp": {
+  "source": "portraits/npc_todo.png",
+  "sha256": "981cc6841c20c4e7a89d74f47dfd338a733e9b006e8749a50319929ee8e12a36",
+  "w": 832,
+  "h": 1216,
+  "png_kb": 721,
+  "webp_kb": 448
+ },
+ "portraits/npc_todo_b.webp": {
+  "source": "portraits/npc_todo_b.png",
+  "sha256": "b5f1e1e06c7c83b3a3a626cbf78c5161940c8d9c75301bbe1e3ca3dea86972a9",
+  "w": 832,
+  "h": 1216,
+  "png_kb": 898,
+  "webp_kb": 561
+ },
+ "portraits/npc_todo_c.webp": {
+  "source": "portraits/npc_todo_c.png",
+  "sha256": "1fe887a0d5bb65b5aaa18b81c9db5cd13e00d4c4f6338b1b0027f5d2aae0b210",
+  "w": 832,
+  "h": 1216,
+  "png_kb": 969,
+  "webp_kb": 607
+ },
+ "portraits/npc_toji.webp": {
+  "source": "portraits/npc_toji.png",
+  "sha256": "bcfe38199e0dc5f8acebf60106b1c7884d82a21b4e859bdb1907c11a604be514",
+  "w": 832,
+  "h": 1216,
+  "png_kb": 882,
+  "webp_kb": 544
+ },
+ "portraits/npc_toji_b.webp": {
+  "source": "portraits/npc_toji_b.png",
+  "sha256": "b74526d5454c2ab855fc79c23cffa2b293d5045f0ea583b6685cb624b55b0539",
+  "w": 832,
+  "h": 1216,
+  "png_kb": 927,
+  "webp_kb": 576
+ },
+ "portraits/npc_tsukumo.webp": {
+  "source": "portraits/npc_tsukumo.png",
+  "sha256": "e05eb22b3502d6a5df72de0e6d0884a204f8ad31bb75837376a7a97c10b7e00b",
+  "w": 832,
+  "h": 1216,
+  "png_kb": 1182,
+  "webp_kb": 752
+ },
+ "portraits/npc_tsukumo_b.webp": {
+  "source": "portraits/npc_tsukumo_b.png",
+  "sha256": "f3ae5a6332833130bd9d3785e1a5cbbebfe6c49c47e8c92e507c869ddd15e3c9",
+  "w": 832,
+  "h": 1216,
+  "png_kb": 1232,
+  "webp_kb": 782
+ },
+ "portraits/npc_uraume.webp": {
+  "source": "portraits/npc_uraume.png",
+  "sha256": "2754e02086b4177921f5dbf76798dcac7b797e454d253ea624facebd8f6e6e75",
+  "w": 832,
+  "h": 1216,
+  "png_kb": 876,
+  "webp_kb": 545
+ },
+ "portraits/npc_uro.webp": {
+  "source": "portraits/npc_uro.png",
+  "sha256": "42f40dd9ef49c23ea2c0e713126d6fd19c162b7692f90f04d2f521fd2d9c08b9",
+  "w": 832,
+  "h": 1216,
+  "png_kb": 1094,
+  "webp_kb": 714
+ },
+ "portraits/npc_uro@e1.webp": {
+  "source": "portraits/npc_uro@e1.png",
+  "sha256": "d57725ecc1a3c32936b8b7a731bb31b7e833fe037d5d4198cc432cae863247bf",
+  "w": 832,
+  "h": 1216,
+  "png_kb": 1076,
+  "webp_kb": 662
+ },
+ "portraits/npc_uro_b.webp": {
+  "source": "portraits/npc_uro_b.png",
+  "sha256": "e0f173266c50c2681a777e02e8457e38d46cf5db7e3aab20ce97286abd5da316",
+  "w": 832,
+  "h": 1216,
+  "png_kb": 1284,
+  "webp_kb": 836
+ },
+ "portraits/npc_utahime.webp": {
+  "source": "portraits/npc_utahime.png",
+  "sha256": "e9183bfdf1f2bb0d496083f6a85edc408f77b7159d3025362ac67e017d620edd",
+  "w": 832,
+  "h": 1216,
+  "png_kb": 1091,
+  "webp_kb": 679
+ },
+ "portraits/npc_yaga.webp": {
+  "source": "portraits/npc_yaga.png",
+  "sha256": "d5b80e58e97fd7f9f0ca020545373b79c71d5a9a64fe11bd850119c198dd6d09",
+  "w": 832,
+  "h": 1216,
+  "png_kb": 944,
+  "webp_kb": 584
+ },
+ "portraits/npc_yorozu.webp": {
+  "source": "portraits/npc_yorozu.png",
+  "sha256": "daab655cbdf7359164cad40365bb6ff90092922cd935ceacb7dbf3ba92c2a6cb",
+  "w": 832,
+  "h": 1216,
+  "png_kb": 1091,
+  "webp_kb": 664
+ },
+ "portraits/npc_yorozu@e1.webp": {
+  "source": "portraits/npc_yorozu@e1.png",
+  "sha256": "146e1618f1e4ca0b577025d5eceddaeab64a1eadca4ecd262e3cf9d697164874",
+  "w": 832,
+  "h": 1216,
+  "png_kb": 1271,
+  "webp_kb": 819
+ },
+ "portraits/npc_yuta_zero.webp": {
+  "source": "portraits/npc_yuta_zero.png",
+  "sha256": "454efe38ec5a19ec8867becce1313362208228403c0b2674abdd535bfcdd1af7",
+  "w": 832,
+  "h": 1216,
+  "png_kb": 913,
+  "webp_kb": 570
+ }
+}
