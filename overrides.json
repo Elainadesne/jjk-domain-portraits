@@ -1,6 +1,7 @@
 {
   "npc_amanai": {"fx": 0.4, "fy": 0.34},
   "npc_choso": {"fx": 0.34, "fy": 0.4},
+  "npc_dagon": {"fx": 0.3, "fy": 0.24, "face": [0.37, 0.31, 0.55], "feather": 0.1},
   "npc_fushiguro": {"fx": 0.45, "fy": 0.38},
   "npc_gakuganji": {"fx": 0.31, "fy": 0.3},
   "npc_geto_cult": {"fx": 0.36, "fy": 0.37},

@@ -1,5 +1,5 @@
 {
-  "version": "0.1.1",
+  "version": "0.1.2",
   "items": [
     {
       "id": "npc_amanai",
@@ -17,6 +17,15 @@
       "h": 1024,
       "fx": 0.34,
       "fy": 0.4,
+      "face": true
+    },
+    {
+      "id": "npc_dagon",
+      "path": "portraits/npc_dagon.webp",
+      "w": 768,
+      "h": 1024,
+      "fx": 0.3,
+      "fy": 0.24,
       "face": true
     },
     {

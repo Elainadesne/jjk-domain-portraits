@@ -2,16 +2,17 @@
 
 《咒术回战·领域之境》酒馆角色卡的人物立绘库。卡里的自定义开局前端通过 jsDelivr 拉取，也可以给其他卡复用。
 
-> 状态：v0.1.1。
+> 状态：v0.1.2。
 > - v0.1.0：第一批 P0 共 18 人（五条悟、伏黑惠、虎杖悠仁、钉崎野蔷薇、禅院真希、乙骨忧太、七海建人、家入硝子、狗卷棘、熊猫、东堂葵、冥冥、两面宿傩、羂索、真人、胀相、伏黑甚尔、夏油杰〈教祖〉）。
 > - v0.1.1：补 P1 22 人、P2 5 人、时代变体 9 张，共 45 人＋9 变体。
+> - v0.1.2：补陀艮（领域面板过场用），共 46 人＋9 变体。
 
 ## 怎么引用
 
 一律钉 tag，不用 `@main`：
 
 ```
-https://cdn.jsdelivr.net/gh/Elainadesne/jjk-domain-portraits@v0.1.1/portraits/npc_gojo.webp
+https://cdn.jsdelivr.net/gh/Elainadesne/jjk-domain-portraits@v0.1.2/portraits/npc_gojo.webp
 ```
 
 - 带 tag 的链接会被 jsDelivr 永久缓存。分支链接只缓存 12 小时，而且内容会变。
@@ -46,7 +47,7 @@ https://cdn.jsdelivr.net/gh/Elainadesne/jjk-domain-portraits@v0.1.1/portraits/np
 # 只改了 overrides.json：加 --refit，几秒重算脸位置和方头像
 ```
 
-发版后在卡仓库运行 `node scripts/sync_jjk_assets.mjs --portraits --tag v0.1.1`，把清单写进前端。
+发版后在卡仓库运行 `node scripts/sync_jjk_assets.mjs --portraits --tag v0.1.2`，把清单写进前端。
 
 ## 原图存档
 
