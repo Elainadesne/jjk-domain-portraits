@@ -31,6 +31,22 @@
   "png_kb": 1114,
   "webp_kb": 683
  },
+ "portraits/npc_dagon.webp": {
+  "source": "portraits/npc_dagon.png",
+  "sha256": "6fd249fef45f7e5608691989d76a235cecaef170f1faeb5ff67c23143e4c60ba",
+  "w": 832,
+  "h": 1216,
+  "png_kb": 923,
+  "webp_kb": 621
+ },
+ "portraits/npc_dagon_b.webp": {
+  "source": "portraits/npc_dagon_b.png",
+  "sha256": "47c05b1947feef7abd718c82819b99bd49d5b48eeb7c9c9edf8dfc7c08cc54e0",
+  "w": 832,
+  "h": 1216,
+  "png_kb": 1073,
+  "webp_kb": 698
+ },
  "portraits/npc_fushiguro.webp": {
   "source": "portraits/npc_fushiguro.png",
   "sha256": "d93f21c5ceae8fd8a5434a840278badee4958975291e57e4f0b48650154d5a0e",
