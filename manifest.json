@@ -1,5 +1,5 @@
 {
-  "version": "0.2.0",
+  "version": "0.2.1",
   "items": [
     {
       "id": "npc_amai",
@@ -402,8 +402,8 @@
       "path": "portraits/npc_mechamaru.webp",
       "w": 768,
       "h": 1024,
-      "fx": 0.45,
-      "fy": 0.29,
+      "fx": 0.42,
+      "fy": 0.3,
       "face": true
     },
     {
@@ -438,8 +438,8 @@
       "path": "portraits/npc_mimiko_nanako.webp",
       "w": 768,
       "h": 1024,
-      "fx": 0.5,
-      "fy": 0.34,
+      "fx": 0.47,
+      "fy": 0.31,
       "face": true
     },
     {
@@ -573,8 +573,8 @@
       "path": "portraits/npc_regi.webp",
       "w": 768,
       "h": 1024,
-      "fx": 0.42,
-      "fy": 0.33,
+      "fx": 0.48,
+      "fy": 0.25,
       "face": true
     },
     {
