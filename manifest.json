@@ -1,5 +1,5 @@
 {
-  "version": "0.2.1",
+  "version": "0.2.2",
   "items": [
     {
       "id": "npc_amai",
@@ -402,8 +402,8 @@
       "path": "portraits/npc_mechamaru.webp",
       "w": 768,
       "h": 1024,
-      "fx": 0.42,
-      "fy": 0.3,
+      "fx": 0.495,
+      "fy": 0.305,
       "face": true
     },
     {
