@@ -1,5 +1,5 @@
 {
-  "version": "0.2.2",
+  "version": "0.2.3",
   "items": [
     {
       "id": "npc_amai",
@@ -119,12 +119,30 @@
       "face": true
     },
     {
+      "id": "npc_gojo_fem",
+      "path": "portraits/npc_gojo_fem.webp",
+      "w": 768,
+      "h": 1024,
+      "fx": 0.42,
+      "fy": 0.305,
+      "face": true
+    },
+    {
       "id": "npc_gojo_young",
       "path": "portraits/npc_gojo_young.webp",
       "w": 768,
       "h": 1024,
       "fx": 0.34,
       "fy": 0.45,
+      "face": true
+    },
+    {
+      "id": "npc_gojo_young_fem",
+      "path": "portraits/npc_gojo_young_fem.webp",
+      "w": 768,
+      "h": 1024,
+      "fx": 0.49,
+      "fy": 0.275,
       "face": true
     },
     {
